@@ -109,19 +109,19 @@ export default function Home() {
 
         <div className="grid md:grid-cols-4 gap-6">
           <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:scale-110 hover:shadow-2xl transition-all duration-300 text-center">
-            <h3 className="text-xl font-bold text-black">💼 Job Search</h3>
+            <h3 className="text-xl font-bold text-black">Job Search</h3>
           </div>
 
           <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:scale-110 hover:shadow-2xl transition-all duration-300 text-center">
-            <h3 className="text-xl font-bold text-black">📝 Resume Builder</h3>
+            <h3 className="text-xl font-bold text-black">Resume Builder</h3>
           </div>
 
           <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:scale-110 hover:shadow-2xl transition-all duration-300 text-center">
-            <h3 className="text-xl font-bold text-black">🎯 Career Guidance</h3>
+            <h3 className="text-xl font-bold text-black">Career Guidance</h3>
           </div>
 
           <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:scale-110 hover:shadow-2xl transition-all duration-300 text-center">
-            <h3 className="text-xl font-bold text-black">🚀 Fast Hiring</h3>
+            <h3 className="text-xl font-bold text-black">Fast Hiring</h3>
           </div>
         </div>
       </section>
@@ -134,19 +134,19 @@ export default function Home() {
 
         <div className="grid md:grid-cols-4 gap-6">
           <div className="bg-white p-6 rounded-xl shadow-lg hover:scale-110 hover:shadow-2xl transition-all duration-300 text-center text-black">
-            💼 Easy Job Search
+            Easy Job Search
           </div>
 
           <div className="bg-white p-6 rounded-xl shadow-lg hover:scale-110 hover:shadow-2xl transition-all duration-300 text-center text-black">
-            🚀 One Click Apply
+            One Click Apply
           </div>
 
           <div className="bg-white p-6 rounded-xl shadow-lg hover:scale-110 hover:shadow-2xl transition-all duration-300 text-center text-black">
-            🔒 Secure Platform
+            Secure Platform
           </div>
 
           <div className="bg-white p-6 rounded-xl shadow-lg hover:scale-110 hover:shadow-2xl transition-all duration-300 text-center text-black">
-            🏢 Trusted Companies
+            Trusted Companies
           </div>
         </div>
       </section>
